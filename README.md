@@ -27,7 +27,7 @@ Unlike visual data augmentation (e.g., rotating or flipping images), mechanical 
 
 ---
 
-## 🧠 Methodology Overview (EMR)
+## ⚙️ Methodology Overview (EMR)
 
 <p align="center">
   <img src="fig3.png" alt="Fig. 3. Simulated vibration signal and extracted IMFs" width="85%">
