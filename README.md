@@ -7,6 +7,7 @@
 [![Free PDF](https://img.shields.io/badge/PDF-Author's_Manuscript-brightgreen)](https://zhao62.github.io/Empirical-Mode-Reconstruction/Empirical-Mode-Reconstruction-Fault-Diagnosis-Meng-2022.pdf)
 [![Project Page](https://img.shields.io/badge/Website-Project_Page-informational)](https://zhao62.github.io/Empirical-Mode-Reconstruction/)
 [![Journal](https://img.shields.io/badge/Computers_in_Industry_(Elsevier)-2022-orange)](https://doi.org/10.1016/j.compind.2021.103557)
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-Profile-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=k82TzLwAAAAJ&hl=en)
 
 ---
 
